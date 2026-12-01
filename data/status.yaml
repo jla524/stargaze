@@ -157,7 +157,7 @@ rows:
     system: AI1 / Starmind spacecraft
     scale: "As of 16 September 2026: up to 4,000 kg, a solar array above 1,500 m², 250 kW peak and 175 kW average, a 75 m wingspan, and 160 m² of liquid radiators. An earlier 2026 figure was 120 kW sustained, 150 kW peak, and a 70 m wingspan."
     status: announced
-    milestone: Compute on Starlink satellites as canaries, then AI1 first flights in late 2027 (Gwynne Shotwell). SpaceX and Nvidia have described a space-optimized Vera Rubin NVL72 for the fourth quarter of 2027, and significant scale in 2028.
+    milestone: Compute on Starlink satellites as canaries, then AI1 first flights in late 2027 (Gwynne Shotwell). SpaceX and Nvidia have described a space-optimized Vera Rubin NVL72 for the fourth quarter of 2027, and significant scale in 2028. On 1 December 2026 NVIDIA named that computer Kyber Galaxy, about 0.5 metric tons and one-third the size of the ground rack. That mass is the computer. The spacecraft figures in this row are unchanged.
     record: Sept 16, 2026
     news: spacex-fcc-filing-puts-starmind-mass-at-4-tonnes
 

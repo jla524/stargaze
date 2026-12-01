@@ -31,7 +31,7 @@
       <p class="nvl72-note">One M10 board between the trays.</p>
     </figure>
   </div>
-  <p class="nvl72-note">Both keep the same chip count. The ground drawing matches Nvidia’s rack figure: ten compute trays above nine switch trays, eight compute trays below. The Kessel drawing is a schematic. Eighteen trays and nine trays do not pair one-to-one, and SemiAnalysis did not publish the chassis.</p>
+  <p class="nvl72-note">Both keep the same chip count. The ground drawing matches Nvidia’s rack figure: ten compute trays above nine switch trays, eight compute trays below. The Kessel drawing is a schematic. Eighteen trays and nine trays do not pair one-to-one, and SemiAnalysis did not publish the chassis. The 1 December 2026 Kyber Galaxy announcement is a separate record: cableless, one-third the size, about 0.5 metric tons. NVIDIA did not publish a drawing, so this card does not redraw Kessel as that product.</p>
 </div>
 {{- else -}}
 <div class="nvl72 nvl72-full">
@@ -131,12 +131,16 @@
   </div>
   <p class="nvl72-note">One tray is one operating system and two modules. Each module is one Vera and two Rubin GPUs. Eighteen trays give 36 CPUs and 72 GPUs. GPUDirect reaches GPU memory through the CPU. The tuning guide counts eight ConnectX-9 ASICs on four boards; the DGX user-guide table lists two ConnectX-9 cards. The photo shows two bays. Partner sheets list 288 GB of HBM4 on each Rubin package, 20.7 TB of HBM4 in the rack, and 54 TB of LPDDR5X across the Vera CPUs. NVLink 6 is quoted at 3.6 TB/s per GPU and 260 TB/s across the rack. Those are platform figures, not a Kessel measurement.</p>
 
-  <p class="nvl72-kicker">Three records, kept apart</p>
+  <p class="nvl72-kicker">Four records, kept apart</p>
   <table class="nvl72-table">
     <thead>
       <tr><th>Record</th><th>What it says</th></tr>
     </thead>
     <tbody>
+      <tr>
+        <td>1 Dec 2026<br>Kyber Galaxy</td>
+        <td>NVIDIA and SpaceX. Same 72 Rubin GPUs and 36 Vera CPUs, cableless, same compute density in one-third the size. Ian Buck said about 0.5 metric tons, about three times smaller in size and weight than the ground rack, with a 2027 launch window. He told analysts the thermals, mechanicals, and electricals were redesigned. No drawing, FLOPS figure, or power draw. The 0.5 metric tons is the computer. <a href="/news/nvidia-and-spacex-describe-kyber-galaxy/">News note</a>.</td>
+      </tr>
       <tr>
         <td>24 Aug 2026<br>Musk and Nvidia</td>
         <td>A space-optimized Vera Rubin NVL72 for launch in the fourth quarter of 2027, with significant scale in 2028. Musk called the design simpler, lower cost, denser, and lighter than a traditional rack.</td>
@@ -160,6 +164,7 @@
     <li><a href="https://x.com/SemiAnalysis_/status/2120351564720136389">SemiAnalysis, 11 November 2026</a>. Kessel, the midplane, M10 versus M9, back-to-back trays. The full note is paywalled. <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/spacex-develops-its-own-kessel-rack-scale-system-featuring-72-nvidia-rubin-gpus-for-data-centers-in-space-report-claims-replaces-conventional-nvlink-cable-assemblies-with-a-massive-84-layer-printed-circuit-board">Tom’s Hardware</a> and <a href="https://www.datacenterdynamics.com/en/news/spacex-developing-custom-nvidia-vera-rubin-rack-dubbed-kessel-for-its-orbital-data-centers-report/">Data Center Dynamics</a> wrote it up.</li>
     <li><a href="https://www.servethehome.com/the-nvidia-rubin-nvl576-kyber-midplane-is-huge/">ServeTheHome, GTC 2025</a>. Kyber’s photographed midplane: compute on one side, switches on the other.</li>
     <li>Elon Musk and Nvidia, 24 August 2026, as logged by <a href="https://www.lightreading.com/satellite/with-nvidia-on-board-spacex-orbital-data-centers-to-hit-significant-scale-in-2028">Light Reading</a> and this site’s <a href="/news/spacex-and-nvidia-target-q4-2027-starmind-launch-scale-in-2028/">news note</a>.</li>
+    <li><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">NVIDIA, 1 December 2026</a>. Kyber Galaxy press release: 72 Rubin GPUs, 36 Vera CPUs, cableless, one-third the size. <a href="https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/">Reuters</a> for about 0.5 metric tons, about three times smaller in size and weight, and 2027. <a href="https://www.constellationr.com/insights/news/nvidia-shrinks-vera-rubin-nvl72-system-space">Constellation Research</a> for the 1.5 metric ton ground figure and the redesign quote.</li>
     <li>AMAX LiquidMax sheet, September 2026, for 188 kW / 228 kW. Cisco’s Vera Rubin NVL72 datasheet for 20.7 TB HBM4, 54 TB LPDDR5X, 3.6 TB/s, and 260 TB/s. Integrator sheets, not a SpaceX spec. Lenovo CSR4172 V3 confirms the same 10 / 9 / 8 split.</li>
   </ol>
 </div>

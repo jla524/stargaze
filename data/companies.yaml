@@ -136,8 +136,9 @@ companies:
     roles: [constellation, launch]
     site: https://www.spacex.com
     specs: /specs/#ai1--starmind
-    summary: AI1 is an announced spacecraft. A 10 November 2026 supply contract orders a heterojunction solar-cell line for the Bastrop factory, with first delivery targeted for the first half of 2027 and a stated scale of more than 100 GW of production equipment. That equipment figure is not the spacecraft power. On 25 November 2026 the FCC Space Bureau authorized up to one million Starmind satellites for backup radio links. Satellites that will operate above 600 km need a later modification with a final debris plan. The grant is not a launch slot, and it does not change the spacecraft figures.
+    summary: AI1 is an announced spacecraft. On 1 December 2026 NVIDIA and SpaceX described Kyber Galaxy, a cableless Vera Rubin NVL72 with the same 72 Rubin GPUs and 36 Vera CPUs, in one-third the size of the ground rack. Ian Buck said that computer weighs about 0.5 metric tons. That figure is the computer, and the 16 September spacecraft figures are unchanged. A 10 November 2026 supply contract orders a heterojunction solar-cell line for the Bastrop factory, with first delivery targeted for the first half of 2027 and a stated scale of more than 100 GW of production equipment. That equipment figure is not the spacecraft power. On 25 November 2026 the FCC Space Bureau authorized up to one million Starmind satellites for backup radio links. Satellites that will operate above 600 km need a later modification with a final debris plan. The grant is not a launch slot, and it does not change the spacecraft figures.
     news:
+      - nvidia-and-spacex-describe-kyber-galaxy
       - fcc-authorizes-up-to-1-million-starmind-satellites
       - spacex-orders-singulus-line-for-starmind-solar-cells
       - spacex-fcc-filing-puts-starmind-mass-at-4-tonnes
@@ -232,8 +233,9 @@ companies:
     name: NVIDIA
     group: chips
     roles: [chips]
-    summary: Supplies the Space-1 Vera Rubin module, described as up to 25× an H100. That is a module figure, not a spacecraft. An H100 has flown on Starcloud-1.
+    summary: On 1 December 2026 NVIDIA and SpaceX described Kyber Galaxy, a cableless Vera Rubin NVL72 with the same 72 Rubin GPUs and 36 Vera CPUs, in one-third the size of the ground rack. Ian Buck said that computer weighs about 0.5 metric tons. It is a computer, not a spacecraft. NVIDIA also supplies the Space-1 Vera Rubin module, described as up to 25× an H100. That is a module figure. An H100 has flown on Starcloud-1.
     news:
+      - nvidia-and-spacex-describe-kyber-galaxy
       - nvidia-launches-space-computing-rocketing-ai-into-orbit
 
   - id: atomic-6

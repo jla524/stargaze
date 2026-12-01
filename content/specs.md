@@ -1,6 +1,6 @@
 ---
 title: "Starmind and public specifications"
-date: 2026-11-25
+date: 2026-12-01
 description: "Dated public figures for AI1, Project Suncatcher, Starcloud, and Project Sunrise. Earlier revisions stay on their own rows."
 ShowToc: true
 TocOpen: true
@@ -11,7 +11,7 @@ hideMeta: true
 
 Each row is a figure this site already records, tied to the date it was stated. A later note that repeats an older number does not replace a newer one. A target year is not a launch slot. An application is not permission to launch, and a radio grant is not a spacecraft design.
 
-Checked against the [news log](/news/) through 25 November 2026. Whether a system has flown, is on a manifest, is authorized, or is only a filing is on the [status board](/status/).
+Checked against the [news log](/news/) through 1 December 2026. Whether a system has flown, is on a manifest, is authorized, or is only a filing is on the [status board](/status/).
 
 ## How to read this
 
@@ -169,6 +169,11 @@ Record: [Aug 25, 2026](/news/spacex-and-nvidia-target-q4-2027-starmind-launch-sc
 
 - Late 2027 for the first AI1 satellites, with compute on Starlink satellites before that as canaries. Gwynne Shotwell, at the 2026 IPO. [Jun 12, 2026](/news/spacex-ipo-raises-75b-at-1-77t-valuation-orbital-ai-central-to-story/).
 - A space-optimized Vera Rubin NVL72 aimed at the fourth quarter of 2027, and significant scale in 2028. [Aug 25, 2026](/news/spacex-and-nvidia-target-q4-2027-starmind-launch-scale-in-2028/). Both dates depend on Starship's flight rate.
+
+**Compute box, 1 December 2026.** The computer. The spacecraft table above is unchanged.
+
+- Kyber Galaxy, codesigned with NVIDIA. Same 72 Rubin GPUs and 36 Vera CPUs as a Vera Rubin NVL72. Cableless. NVIDIA says the same compute density in one-third the size. Ian Buck said about 0.5 metric tons, and about three times smaller in size and weight than the ground rack, with a 2027 launch window. No published drawing, FLOPS figure, or power draw for this box. [Dec 1, 2026](/news/nvidia-and-spacex-describe-kyber-galaxy/).
+- The 0.5 metric ton figure is the computer. The September spacecraft remains up to 4,000 kg. The 2027 window sits in the same season as the fourth-quarter 2027 target above. The [rack page](/technical/nvl72/) keeps this record apart from the unconfirmed Kessel midplane.
 
 **Factory.** Not a spacecraft revision, and not a launch slot.
 

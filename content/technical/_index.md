@@ -26,12 +26,12 @@ For AI1, the 16 July 2026 revision is about 250 kW peak, battery-assisted, and a
 
 ## The rack
 
-Nvidia publishes the ground Vera Rubin NVL72. A SemiAnalysis report on 11 November 2026, written up by Tom’s Hardware, describes a SpaceX redesign called Kessel: the same 72 GPUs, with the rear cable cartridges replaced by one circuit board. The card shows that difference. The full plates open on request, and they also live on [their own page](/technical/nvl72/).
+Nvidia publishes the ground Vera Rubin NVL72. On 1 December 2026 NVIDIA and SpaceX named Kyber Galaxy: the same 72 GPUs and 36 CPUs, cableless, in one-third the size, at about 0.5 metric tons. A SemiAnalysis report on 11 November 2026, written up by Tom’s Hardware, describes an unconfirmed redesign called Kessel that replaces the rear cable cartridges with one circuit board. The December announcement does not name that board. The card shows the documented ground rack and the reported Kessel difference. The full plates open on request, and they also live on [their own page](/technical/nvl72/).
 
 <div class="resource-card" id="nvl72">
   <h3 class="section-title"><a href="/technical/nvl72/">How a Vera Rubin NVL72 is stacked</a></h3>
-  <p class="card-date">Nvidia DGX guide · SemiAnalysis, 11 Nov 2026</p>
-  <p>Seventy-two Rubin GPUs and 36 Vera CPUs share one NVLink domain, in 18 compute trays and 9 switch trays. On the ground rack the trays stack in one column and the NVLink copper runs in four rear cartridges. Kessel is reported to turn the trays back-to-back around an 84-layer midplane, for racks on the ground and in orbit. SpaceX and Nvidia have not confirmed the report.</p>
+  <p class="card-date">NVIDIA, 1 Dec 2026 · DGX guide · SemiAnalysis, 11 Nov 2026</p>
+  <p>Seventy-two Rubin GPUs and 36 Vera CPUs share one NVLink domain, in 18 compute trays and 9 switch trays. On the ground rack the trays stack in one column and the NVLink copper runs in four rear cartridges. Kyber Galaxy is the 1 December name for a cableless package at about 0.5 metric tons. Kessel is the unconfirmed report of trays turned back-to-back around an 84-layer midplane. SpaceX and Nvidia have not confirmed that board.</p>
   {{< nvl72 mode="preview" >}}
   <details class="nvl72-more">
     <summary><span class="when-closed">Show the full layout</span><span class="when-open">Hide the full layout</span></summary>
@@ -67,7 +67,7 @@ The [status board](/status/) is the list of what this site records as flying, ma
 ## Go deeper
 
 - [July 2026 AI1 power revision](/technical/ai1-power/) — batteries, the 250 kW peak, and what that does not change. Battery mass on that page is this site's analysis.
-- [Vera Rubin NVL72 layout](/technical/nvl72/) — Nvidia’s documented ground rack, and the reported Kessel midplane.
+- [Vera Rubin NVL72 layout](/technical/nvl72/) — Nvidia’s documented ground rack, the 1 December 2026 Kyber Galaxy package, and the reported Kessel midplane.
 - [June 2026 AI1 design notes](/technical/ai1-from-starlink/) — manufacturing delta, data path, and diagrams for the earlier 120 kW / 70 m disclosure. The September design is not drawn there.
 
 ## Sources

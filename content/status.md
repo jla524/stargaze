@@ -1,6 +1,6 @@
 ---
 title: "What is actually in orbit"
-date: 2026-11-25
+date: 2026-12-01
 description: "Which orbital compute and storage systems are flying, which are on a named mission, which have a license, which are only applications, and which are company targets."
 ShowToc: true
 TocOpen: true
@@ -11,7 +11,7 @@ hideMeta: true
 
 An edge processor, a storage payload, a single GPU in orbit, and a license for a million satellites are easy to mix together. Each row here is one system. A company can have several rows.
 
-The board was checked against the [news log](/news/) through 25 November 2026. A date in the milestone column is the date in that statement, not a forecast. The record is the news post that row uses. A later funding story does not move a row unless the status itself changed. Marketplaces, price forecasts, and commentary stay in the news log.
+The board was checked against the [news log](/news/) through 1 December 2026. A date in the milestone column is the date in that statement, not a forecast. The record is the news post that row uses. A later funding story does not move a row unless the status itself changed. Marketplaces, price forecasts, and commentary stay in the news log.
 
 - **Flying.** Hardware this site records as in orbit.
 - **Manifested.** Assigned to a named mission. That is not confirmation the spacecraft arrived, and it is not a license.
