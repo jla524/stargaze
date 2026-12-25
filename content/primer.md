@@ -1,6 +1,6 @@
 ---
 title: "What an orbital data center is"
-date: 2026-12-01
+date: 2026-12-22
 description: "What an orbital data center is, the physics and cost constraints behind it, and which systems have actually flown."
 ShowToc: true
 TocOpen: true
@@ -10,7 +10,7 @@ hideAuthor: true
 
 An orbital data center is a spacecraft that turns sunlight into compute and returns the result to Earth. Companies use the same phrase for a single GPU on a small satellite, a cluster of edge processors on an imaging constellation, and a license for a million spacecraft that has not flown. This page separates those cases.
 
-Figures below are the ones already documented on this site. The [news log](/news/) runs through 1 December 2026. When a design has been revised in public, the latest disclosure is the one quoted, and the earlier figure is named.
+Figures below are the ones already documented on this site. The [news log](/news/) runs through 22 December 2026. When a design has been revised in public, the latest disclosure is the one quoted, and the earlier figure is named.
 
 ## Three different systems
 
@@ -68,7 +68,7 @@ A power usage effectiveness (PUE) near 1.05 means almost every watt of electrici
 
 A watt of compute in orbit is cheaper than a watt on the ground only if three things close at the same time. [Economics](/economics/) collects the models. They do not agree on a single multiple, and they are explicit about why.
 
-**Mass you have to launch.** You pay for every kilogram of array, radiator, structure, battery, and shielding. Google has described its design as competitive once launch approaches about $200/kg. Forethought's 2026 comparison puts continuous off-grid orbital power near parity with terrestrial alternatives around $250/kg, and the full data-center cost nearer $100/kg if the spacecraft also gets lighter. Starship's stated target is under $100/kg. The glossary's working range for Falcon 9 is about $1,500–2,000/kg. The target is not the price on today's flights.
+**Mass you have to launch.** You pay for every kilogram of array, radiator, structure, battery, and shielding. Google has described its design as competitive once launch approaches about $200/kg. Forethought's 2026 comparison puts continuous off-grid orbital power near parity with terrestrial alternatives around $250/kg, and the full data-center cost nearer $100/kg if the spacecraft also gets lighter. Starship's stated target is under $100/kg. On 22 December 2026 [Flight 16](/news/starship-flight-16-recovers-both-stages) recovered both stages of one flight. The payload was 24 Starlink satellites, and the under-$100/kg figure stays a target. The glossary's working range for Falcon 9 is about $1,500–2,000/kg. The target is not the price on today's flights.
 
 **How long the hardware survives.** Nobody flies up to swap a failed GPU. Forethought's model assumes about 9% of the compute is lost each year, and about 38% extra non-compute hardware to cope with that. SemiAnalysis uses a five-year orbital life against about fifteen years in a ground hall. On those assumptions, a 2026 orbital GPU-hour is about $8.64 against about $2.37 on the ground, roughly four times, and higher again after a reliability markup. Another analyst comment cited on the Economics page puts the near-term multiple nearer three. TechCrunch has described the cost to deploy as 10–100×. Those are different measurements. The direction is the same: at current launch prices, the orbital GPU is the expensive one.
 
@@ -136,7 +136,7 @@ Lonestar's Freedom payload (2025) belongs in the storage row beside this table. 
 Dates in this list are company statements, not a forecast.
 
 - **Starcloud-2** was still described in September 2026 as a later-2026 flight, with GPUs and a plan to fly Bitcoin ASICs. Starcloud has ordered Starlink laser terminals for this spacecraft and later ones. A lunar-orbit demo with Firefly is manifested no earlier than 2028.
-- **SpaceX** has said compute payloads will fly on Starlink satellites as canaries, with AI1 first flights in late 2027 (Gwynne Shotwell, at the 2026 IPO). Elon Musk and Nvidia have separately described a space-optimized Vera Rubin NVL72 aimed at the fourth quarter of 2027, and significant scale in 2028. Both dates depend on Starship's flight rate. On 1 December 2026 NVIDIA named that computer Kyber Galaxy: the same 72 Rubin GPUs and 36 Vera CPUs, cableless, in one-third the size of the ground rack. Ian Buck said it weighs about 0.5 metric tons and is aimed at a 2027 launch. That mass is the computer. It leaves the September spacecraft figures as they are. On 10 November 2026 SpaceX ordered a heterojunction solar-cell production line for the Bastrop factory. The first line is targeted for the first half of 2027. That is factory equipment, not a launch slot, and it does not change the spacecraft figures. The 25 November 2026 FCC grant requires one operating satellite by 25 November 2033. That date is a license condition. It does not replace the late-2027 company target.
+- **SpaceX** has said compute payloads will fly on Starlink satellites as canaries, with AI1 first flights in late 2027 (Gwynne Shotwell, at the 2026 IPO). Elon Musk and Nvidia have separately described a space-optimized Vera Rubin NVL72 aimed at the fourth quarter of 2027, and significant scale in 2028. Both dates depend on Starship's flight rate. On 22 December 2026 Flight 16 recovered both stages. The payload was Starlink, and the late-2027 company target is unchanged. On 1 December 2026 NVIDIA named that computer Kyber Galaxy: the same 72 Rubin GPUs and 36 Vera CPUs, cableless, in one-third the size of the ground rack. Ian Buck said it weighs about 0.5 metric tons and is aimed at a 2027 launch. That mass is the computer. It leaves the September spacecraft figures as they are. On 10 November 2026 SpaceX ordered a heterojunction solar-cell production line for the Bastrop factory. The first line is targeted for the first half of 2027. That is factory equipment, not a launch slot, and it does not change the spacecraft figures. The 25 November 2026 FCC grant requires one operating satellite by 25 November 2033. That date is a license condition. It does not replace the late-2027 company target.
 - **Google** is targeting a two-satellite optical-link test in 2027. On 30 October 2026 the October prototype returned a Gemma 4 result. Google has said it does not expect usefully operational orbital AI for several years.
 - **Cowboy Space**, formerly Aetherflux, is targeting Reason-2, a GPU satellite, for 2027, and a first Big Iron flight for 2028. Big Iron's upper stage is designed to stay in orbit as a megawatt-class node.
 - **Sophia Space** plans a TILE demonstration in 2027. The $300 million satellite-lease announcement in September 2026 is a non-binding letter of support.

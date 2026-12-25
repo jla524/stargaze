@@ -26,12 +26,12 @@ For AI1, the 16 July 2026 revision is about 250 kW peak, battery-assisted, and a
 
 ## The rack
 
-Nvidia publishes the ground Vera Rubin NVL72. On 1 December 2026 NVIDIA and SpaceX named Kyber Galaxy: the same 72 GPUs and 36 CPUs, cableless, in one-third the size, at about 0.5 metric tons. A SemiAnalysis report on 11 November 2026, written up by Tom’s Hardware, describes an unconfirmed redesign called Kessel that replaces the rear cable cartridges with one circuit board. The December announcement does not name that board. The card shows the documented ground rack and the reported Kessel difference. The full plates open on request, and they also live on [their own page](/technical/nvl72/).
+Nvidia publishes the ground Vera Rubin NVL72. On 1 December 2026 NVIDIA and SpaceX named Kyber Galaxy: the same 72 GPUs and 36 CPUs, on a cableless NVLink midplane, at about 0.5 metric tons. The front face holds 10 compute blades and 4 switch blades. The rear holds 8 and 5. The card shows that split next to the ground rack. The full plates open on request, and they also live on [their own page](/technical/nvl72/).
 
 <div class="resource-card" id="nvl72">
   <h3 class="section-title"><a href="/technical/nvl72/">How a Vera Rubin NVL72 is stacked</a></h3>
   <p class="card-date">NVIDIA, 1 Dec 2026 · DGX guide · SemiAnalysis, 11 Nov 2026</p>
-  <p>Seventy-two Rubin GPUs and 36 Vera CPUs share one NVLink domain, in 18 compute trays and 9 switch trays. On the ground rack the trays stack in one column and the NVLink copper runs in four rear cartridges. Kyber Galaxy is the 1 December name for a cableless package at about 0.5 metric tons. Kessel is the unconfirmed report of trays turned back-to-back around an 84-layer midplane. SpaceX and Nvidia have not confirmed that board.</p>
+  <p>Seventy-two Rubin GPUs and 36 Vera CPUs share one NVLink domain. On the ground rack the trays stack in one column and the NVLink copper runs in four rear cartridges. Kyber Galaxy puts 10 compute blades and 4 switch blades on the front of a cableless midplane, and 8 compute blades and 5 switch blades on the rear. ConnectX-9 is the named scale-out NIC. The midplane is the part a ground hall can reuse. Radiation hardening, solar, and deployable radiators stay with the spacecraft.</p>
   {{< nvl72 mode="preview" >}}
   <details class="nvl72-more">
     <summary><span class="when-closed">Show the full layout</span><span class="when-open">Hide the full layout</span></summary>

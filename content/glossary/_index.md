@@ -100,7 +100,7 @@ Further: [Status](/status/#filed).
 
 <h3 id="starship">Starship</h3>
 
-SpaceX's fully reusable heavy-lift vehicle, still the stated path to a much lower price per kilogram. This site treats under $100/kg as that target. The working range used here for Falcon 9 is about $1,500–2,000/kg. The target is not today's price.
+SpaceX's heavy-lift vehicle, and the stated path to a much lower price per kilogram. On 22 December 2026 [Flight 16](/news/starship-flight-16-recovers-both-stages) recovered both stages of one flight. Those stages have each flown once. This site treats under $100/kg as the target. The working range used here for Falcon 9 is about $1,500–2,000/kg. The target is not today's price.
 
 Further: [Launch price](/economics/#launch-price).
 

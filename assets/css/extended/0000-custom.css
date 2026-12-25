@@ -1722,6 +1722,100 @@ a {
   text-align: center;
 }
 
+.galaxy {
+  display: grid;
+  grid-template-columns: 1fr 3.2rem 1fr;
+  gap: 0.35rem;
+  height: 11.5rem;
+  align-items: stretch;
+}
+
+.galaxy .face {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 0;
+  min-width: 0;
+}
+
+.galaxy .slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 0.15rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.galaxy .slot.cmp {
+  background: #e8e8e8;
+  color: #161616;
+}
+
+.galaxy .slot.sw {
+  background: #3a3a3a;
+  color: #e8e8e8;
+}
+
+.galaxy .board {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  background: #dcdcdc;
+  color: #161616;
+  text-align: center;
+}
+
+.galaxy .board span {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.galaxy-full {
+  grid-template-columns: 1fr 7.4rem 1fr;
+  grid-template-rows: auto 16rem;
+  height: auto;
+  gap: 0.35rem 0.55rem;
+}
+
+.galaxy-full .face-label:nth-child(1) { grid-area: 1 / 1; }
+.galaxy-full .face-label.mid { grid-area: 1 / 2; }
+.galaxy-full .face-label:nth-child(3) { grid-area: 1 / 3; }
+.galaxy-full .face.front { grid-area: 2 / 1; }
+.galaxy-full .board { grid-area: 2 / 2; }
+.galaxy-full .face.rear { grid-area: 2 / 3; }
+
+.galaxy-full .face-label {
+  margin: 0;
+  min-width: 0;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.galaxy-full .board span {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.galaxy-full .slot {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+}
+
 
 
 .nvl72-tray {
@@ -1932,6 +2026,25 @@ a {
     height: auto;
     align-self: stretch;
   }
+
+  .galaxy:not(.galaxy-full) {
+    grid-template-columns: 1fr;
+    grid-template-rows: 7rem 3.2rem 7rem;
+    height: auto;
+  }
+
+  .galaxy-full {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 8rem auto 4.2rem auto 8rem;
+    height: auto;
+  }
+
+  .galaxy-full .face-label:nth-child(1) { grid-area: 1 / 1; }
+  .galaxy-full .face.front { grid-area: 2 / 1; }
+  .galaxy-full .face-label.mid { grid-area: 3 / 1; }
+  .galaxy-full .board { grid-area: 4 / 1; }
+  .galaxy-full .face-label:nth-child(3) { grid-area: 5 / 1; }
+  .galaxy-full .face.rear { grid-area: 6 / 1; }
 
   .nvl72-band {
     grid-template-columns: 1fr;

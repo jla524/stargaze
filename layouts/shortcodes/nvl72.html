@@ -22,16 +22,22 @@
       <p class="nvl72-note">Four cable cartridges behind the trays.</p>
     </figure>
     <figure>
-      <figcaption>Kessel · reported</figcaption>
-      <div class="kessel-mini" role="img" aria-label="Schematic of 18 compute trays and 9 switch trays on opposite faces of one midplane.">
-        <div class="bars compute">{{ range seq 18 }}<i></i>{{ end }}</div>
-        <div class="board"><b>84</b><span>layers</span></div>
-        <div class="bars switch">{{ range seq 9 }}<i></i>{{ end }}</div>
+      <figcaption>Kyber Galaxy · orbit</figcaption>
+      <div class="galaxy" role="img" aria-label="Kyber Galaxy. Front face: 10 compute blades and 4 switch blades. Rear face: 8 compute blades and 5 switch blades. A cableless NVLink midplane between the faces. Blade order on each face is unpublished.">
+        <div class="face">
+          <div class="slot cmp" style="flex:10">10</div>
+          <div class="slot sw" style="flex:4">4</div>
+        </div>
+        <div class="board"><span>NVLink</span></div>
+        <div class="face">
+          <div class="slot cmp" style="flex:8">8</div>
+          <div class="slot sw" style="flex:5">5</div>
+        </div>
       </div>
-      <p class="nvl72-note">One M10 board between the trays.</p>
+      <p class="nvl72-note">10 compute and 4 switch in front. 8 and 5 behind.</p>
     </figure>
   </div>
-  <p class="nvl72-note">Both keep the same chip count. The ground drawing matches Nvidia’s rack figure: ten compute trays above nine switch trays, eight compute trays below. The Kessel drawing is a schematic. Eighteen trays and nine trays do not pair one-to-one, and SemiAnalysis did not publish the chassis. The 1 December 2026 Kyber Galaxy announcement is a separate record: cableless, one-third the size, about 0.5 metric tons. NVIDIA did not publish a drawing, so this card does not redraw Kessel as that product.</p>
+  <p class="nvl72-note">Both keep 72 Rubin GPUs and 36 Vera CPUs. The ground drawing matches Nvidia’s rack figure: one column, NVLink in four rear cartridges. Kyber Galaxy, from NVIDIA’s 1 December 2026 technical post, puts blades on both faces of a cableless midplane. The bars are counts. NVIDIA did not publish the order on a face.</p>
 </div>
 {{- else -}}
 <div class="nvl72 nvl72-full">
@@ -87,19 +93,55 @@
   </div>
   <p class="nvl72-note">The bright path is one GPU link: out the rear of a top compute tray, down the cartridge, into a switch tray. Nvidia’s block diagram shows every Rubin fanning out to all nine switch trays. Descriptions of this spine put it at about 5,000 copper cables, more than two miles, in four serviceable cartridges. Cold plates on the CPUs, GPUs, and networking tie into manifolds in the same rear volume. Facility hoses couple at FD83 fittings. The cartridge is drawn only beside the compute and switch trays.</p>
 
-  <p class="nvl72-kicker">Kessel, as reported</p>
-  <div class="kessel-full" role="img" aria-label="Schematic side view. Eighteen compute trays mate to one face of an 84-layer board. Nine switch trays mate to the other face.">
-    <p class="face-label">18 compute trays</p>
-    <p class="face-label mid">84-layer M10</p>
-    <p class="face-label">9 switch trays</p>
-    <div class="bars compute">{{ range seq 18 }}<i></i>{{ end }}</div>
-    <div class="board"><span>Passive copper. The switch ASICs stay in the nine trays.</span></div>
-    <div class="bars switch">{{ range seq 9 }}<i></i>{{ end }}</div>
+  <p class="nvl72-kicker">Kyber Galaxy</p>
+  <div class="galaxy galaxy-full" role="img" aria-label="Kyber Galaxy faces. Front: 10 compute blades and 4 NVLink switch blades. Rear: 8 compute blades and 5 NVLink switch blades. A cableless NVLink midplane connects 18 compute blades to 9 switch blades. The order of blades on each face is unpublished.">
+    <p class="face-label">Front</p>
+    <p class="face-label mid">Midplane</p>
+    <p class="face-label">Rear</p>
+    <div class="face front">
+      <div class="slot cmp" style="flex:10">10 compute</div>
+      <div class="slot sw" style="flex:4">4 switch</div>
+    </div>
+    <div class="board"><span>Cableless NVLink. 18 compute blades to 9 switch blades.</span></div>
+    <div class="face rear">
+      <div class="slot cmp" style="flex:8">8 compute</div>
+      <div class="slot sw" style="flex:5">5 switch</div>
+    </div>
   </div>
-  <p class="nvl72-note">SemiAnalysis, 11 November 2026: the trays sit back-to-back around the board, “a mini Kyber,” for terrestrial deployment and for orbital deployment. The board is 84 layers of M10 laminate, against 156 layers of M9 the firm cites for the earlier Kyber design. Kyber’s public name has shifted between a single rack and a multi-rack domain, so this page uses it only as that midplane precedent. The strata in the preview are a texture. The layer count is 84. Power shelves, manifolds, and the real tray pitch are absent from the report.</p>
+  <p class="nvl72-note">Caption from NVIDIA’s <a href="https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/">1 December 2026 technical post</a>. The midplane replaces the Oberon cable spine. White is a compute blade, four Rubin GPUs and two Vera CPUs. Gray is an NVLink 6 switch blade. The bars are the published counts, grouped so the numbers are readable. NVIDIA did not publish the order on a face, a layer count, or a power-shelf drawing. An 11 November report called Kessel put all 18 compute trays on one face of an 84-layer board and all 9 switch trays on the other. That layout is not this caption.</p>
 
-  <p class="nvl72-kicker">Inside one compute tray</p>
-  <p class="nvl72-note lead">Nvidia’s top view of the DGX compute tray. The rear, on the left, faces the spine. Kessel keeps four Rubin packages and two Vera CPUs per tray. SpaceX is reported to buy those packages and skip Nvidia’s assembled compute boards, so the board under the chips may differ. This is the Nvidia tray.</p>
+  <p class="nvl72-kicker">One compute blade</p>
+  <p class="nvl72-note lead">The blade is the same two modules as a ground tray. Scale-up leaves through the midplane. Scale-out is the ConnectX-9 SuperNIC the post names. The post does not give a NIC count, a port speed, or a pinout.</p>
+  <div class="nvl72-tray">
+    <div class="zone">
+      <p class="zone-label">Edge · midplane</p>
+      <div class="pipe nv">NVLink mates</div>
+      <div class="pipe">Cold plate</div>
+    </div>
+    <div class="zone">
+      <p class="zone-label">4 Rubin · 2 Vera</p>
+      <div class="dies">
+        <div class="gpu">Rubin<small>GPU 0</small></div>
+        <div class="gpu">Rubin<small>GPU 1</small></div>
+        <div class="cpu">Vera<small>CPU 0</small></div>
+        <div class="gpu">Rubin<small>GPU 2</small></div>
+        <div class="gpu">Rubin<small>GPU 3</small></div>
+        <div class="cpu">Vera<small>CPU 1</small></div>
+      </div>
+    </div>
+    <div class="zone">
+      <p class="zone-label">Scale-out</p>
+      <div class="bay">ConnectX-9<small>Named. Count unpublished.</small></div>
+    </div>
+  </div>
+  <p class="nvl72-note">On the ground tray, each Vera reaches two Rubin GPUs over NVLink-C2C, and the front edge also carries BlueField-4 and E1.S bays. The Galaxy post keeps the chip count and names ConnectX-9. It does not redraw the on-blade link, and it does not name BlueField-4. Cold plates on the compute blades and the switch blades feed the customer’s radiators. The satellite’s laser terminals sit outside this blade.</p>
+
+  <p class="nvl72-kicker">What a ground hall can use</p>
+  <p class="nvl72-note lead">The cableless midplane is the Kyber architecture. NVIDIA describes it as the replacement for the Oberon NVLink spine, and Kyber Galaxy as the space-qualified NVL72 that uses it. A ground rack can drop the same cable cartridges. The 2025 Kyber photographs were that idea at a larger GPU count: vertical blades, compute on one side of a midplane and switches on the other, aimed at NVL144 and NVL576. Galaxy is the 72-GPU box, with compute and switches on both faces.</p>
+  <p class="nvl72-note">The orbit-only list is radiation-tolerant parts, a hardware watchdog for single-event upsets, low-outgas materials, conformal coating, whisker-resistant solder, a solar array, and deployable radiators. A ground hall already liquid-cools the tray and rejects the heat to facility water. NVIDIA has not said the Galaxy box itself will be installed in a terrestrial hall. The 0.5 metric ton figure and the one-third volume are launch figures. The technical post also states up to 3.6 exaflops of NVFP4 inference per satellite, and calls that 900× an H100. That is an inference figure for this package. It is not a new training rating for the ground rack.</p>
+
+  <p class="nvl72-kicker">Inside one ground compute tray</p>
+  <p class="nvl72-note lead">Nvidia’s top view of the DGX compute tray. The rear, on the left, faces the cable cartridges. This is the documented ground board.</p>
   <div class="nvl72-tray">
     <div class="zone">
       <p class="zone-label">Rear · spine</p>
@@ -129,7 +171,7 @@
       <div class="bay dim">4× E1.S cache</div>
     </div>
   </div>
-  <p class="nvl72-note">One tray is one operating system and two modules. Each module is one Vera and two Rubin GPUs. Eighteen trays give 36 CPUs and 72 GPUs. GPUDirect reaches GPU memory through the CPU. The tuning guide counts eight ConnectX-9 ASICs on four boards; the DGX user-guide table lists two ConnectX-9 cards. The photo shows two bays. Partner sheets list 288 GB of HBM4 on each Rubin package, 20.7 TB of HBM4 in the rack, and 54 TB of LPDDR5X across the Vera CPUs. NVLink 6 is quoted at 3.6 TB/s per GPU and 260 TB/s across the rack. Those are platform figures, not a Kessel measurement.</p>
+  <p class="nvl72-note">One tray is one operating system and two modules. Each module is one Vera and two Rubin GPUs. Eighteen trays give 36 CPUs and 72 GPUs. GPUDirect reaches GPU memory through the CPU. The tuning guide counts eight ConnectX-9 ASICs on four boards; the DGX user-guide table lists two ConnectX-9 cards. The photo shows two bays. Partner sheets list 288 GB of HBM4 on each Rubin package, 20.7 TB of HBM4 in the rack, and 54 TB of LPDDR5X across the Vera CPUs. NVLink 6 is quoted at 3.6 TB/s per GPU and 260 TB/s across the rack. Those are ground-platform figures. The Galaxy post does not restate them.</p>
 
   <p class="nvl72-kicker">Four records, kept apart</p>
   <table class="nvl72-table">
@@ -139,7 +181,7 @@
     <tbody>
       <tr>
         <td>1 Dec 2026<br>Kyber Galaxy</td>
-        <td>NVIDIA and SpaceX. Same 72 Rubin GPUs and 36 Vera CPUs, cableless, same compute density in one-third the size. Ian Buck said about 0.5 metric tons, about three times smaller in size and weight than the ground rack, with a 2027 launch window. He told analysts the thermals, mechanicals, and electricals were redesigned. No drawing, FLOPS figure, or power draw. The 0.5 metric tons is the computer. <a href="/news/nvidia-and-spacex-describe-kyber-galaxy/">News note</a>.</td>
+        <td>NVIDIA and SpaceX. Same 72 Rubin GPUs and 36 Vera CPUs. Front face 10 compute blades and 4 switch blades, rear face 8 and 5, on a cableless NVLink midplane. ConnectX-9 SuperNICs are named, without a count. Up to 3.6 exaflops NVFP4 inference per satellite. About 0.5 metric tons, one-third the mass and volume of the Oberon rack. The 0.5 metric tons is the computer. <a href="/news/nvidia-and-spacex-describe-kyber-galaxy/">News note</a>.</td>
       </tr>
       <tr>
         <td>24 Aug 2026<br>Musk and Nvidia</td>
@@ -155,7 +197,7 @@
       </tr>
     </tbody>
   </table>
-  <p class="nvl72-note">On the ground, cold plates, an in-rack manifold, and FD83 hoses carry heat to facility water. In orbit, the September 2026 AI1 design quotes 160 m² of liquid radiators for the spacecraft. The Kessel report does not describe the loop between the tray cold plates and those radiators. Radiator area sets how long the heat can be sustained.</p>
+  <p class="nvl72-note">On the ground, cold plates, an in-rack manifold, and FD83 hoses carry heat to facility water. On Kyber Galaxy, cold plates on each blade feed the customer’s radiators. The September 2026 AI1 design quotes 160 m² of liquid radiators for the spacecraft. That area is still the spacecraft record. The Galaxy post does not give a radiator area of its own.</p>
 
   <p class="nvl72-kicker">Sources</p>
   <ol class="nvl72-sources">
@@ -164,7 +206,7 @@
     <li><a href="https://x.com/SemiAnalysis_/status/2120351564720136389">SemiAnalysis, 11 November 2026</a>. Kessel, the midplane, M10 versus M9, back-to-back trays. The full note is paywalled. <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/spacex-develops-its-own-kessel-rack-scale-system-featuring-72-nvidia-rubin-gpus-for-data-centers-in-space-report-claims-replaces-conventional-nvlink-cable-assemblies-with-a-massive-84-layer-printed-circuit-board">Tom’s Hardware</a> and <a href="https://www.datacenterdynamics.com/en/news/spacex-developing-custom-nvidia-vera-rubin-rack-dubbed-kessel-for-its-orbital-data-centers-report/">Data Center Dynamics</a> wrote it up.</li>
     <li><a href="https://www.servethehome.com/the-nvidia-rubin-nvl576-kyber-midplane-is-huge/">ServeTheHome, GTC 2025</a>. Kyber’s photographed midplane: compute on one side, switches on the other.</li>
     <li>Elon Musk and Nvidia, 24 August 2026, as logged by <a href="https://www.lightreading.com/satellite/with-nvidia-on-board-spacex-orbital-data-centers-to-hit-significant-scale-in-2028">Light Reading</a> and this site’s <a href="/news/spacex-and-nvidia-target-q4-2027-starmind-launch-scale-in-2028/">news note</a>.</li>
-    <li><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">NVIDIA, 1 December 2026</a>. Kyber Galaxy press release: 72 Rubin GPUs, 36 Vera CPUs, cableless, one-third the size. <a href="https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/">Reuters</a> for about 0.5 metric tons, about three times smaller in size and weight, and 2027. <a href="https://www.constellationr.com/insights/news/nvidia-shrinks-vera-rubin-nvl72-system-space">Constellation Research</a> for the 1.5 metric ton ground figure and the redesign quote.</li>
+    <li><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">NVIDIA, 1 December 2026</a>, press release. <a href="https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/">Technical post</a> for the midplane, the 10/4 and 8/5 faces, ConnectX-9, NVLink 6, cold plates to customer radiators, and 3.6 exaflops NVFP4. <a href="https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/">Ian Buck’s GTC note</a> for the single circuit-board midplane. <a href="https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/">Reuters</a> for about 0.5 metric tons and 2027. <a href="https://www.constellationr.com/insights/news/nvidia-shrinks-vera-rubin-nvl72-system-space">Constellation Research</a> for the 1.5 metric ton ground figure.</li>
     <li>AMAX LiquidMax sheet, September 2026, for 188 kW / 228 kW. Cisco’s Vera Rubin NVL72 datasheet for 20.7 TB HBM4, 54 TB LPDDR5X, 3.6 TB/s, and 260 TB/s. Integrator sheets, not a SpaceX spec. Lenovo CSR4172 V3 confirms the same 10 / 9 / 8 split.</li>
   </ol>
 </div>

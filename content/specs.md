@@ -1,6 +1,6 @@
 ---
 title: "Starmind and public specifications"
-date: 2026-12-01
+date: 2026-12-22
 description: "Dated public figures for AI1, Project Suncatcher, Starcloud, and Project Sunrise. Earlier revisions stay on their own rows."
 ShowToc: true
 TocOpen: true
@@ -11,7 +11,7 @@ hideMeta: true
 
 Each row is a figure this site already records, tied to the date it was stated. A later note that repeats an older number does not replace a newer one. A target year is not a launch slot. An application is not permission to launch, and a radio grant is not a spacecraft design.
 
-Checked against the [news log](/news/) through 1 December 2026. Whether a system has flown, is on a manifest, is authorized, or is only a filing is on the [status board](/status/).
+Checked against the [news log](/news/) through 22 December 2026. Flight 16 and the Cisco–Thales cooperation add no mass, power, or radiator figure. Whether a system has flown, is on a manifest, is authorized, or is only a filing is on the [status board](/status/).
 
 ## How to read this
 
@@ -172,7 +172,7 @@ Record: [Aug 25, 2026](/news/spacex-and-nvidia-target-q4-2027-starmind-launch-sc
 
 **Compute box, 1 December 2026.** The computer. The spacecraft table above is unchanged.
 
-- Kyber Galaxy, codesigned with NVIDIA. Same 72 Rubin GPUs and 36 Vera CPUs as a Vera Rubin NVL72. Cableless. NVIDIA says the same compute density in one-third the size. Ian Buck said about 0.5 metric tons, and about three times smaller in size and weight than the ground rack, with a 2027 launch window. No published drawing, FLOPS figure, or power draw for this box. [Dec 1, 2026](/news/nvidia-and-spacex-describe-kyber-galaxy/).
+- Kyber Galaxy, codesigned with NVIDIA. Same 72 Rubin GPUs and 36 Vera CPUs as a Vera Rubin NVL72. A cableless NVLink midplane joins 10 compute blades and 4 switch blades in front to 8 compute blades and 5 switch blades behind. ConnectX-9 SuperNICs are named, without a count. Up to 3.6 exaflops of NVFP4 inference per satellite. Ian Buck said about 0.5 metric tons. The technical post targets one-third the mass and volume of the ground rack, with a 2027 launch window. No published power draw, NIC count, or blade order on a face. [Dec 1, 2026](/news/nvidia-and-spacex-describe-kyber-galaxy/).
 - The 0.5 metric ton figure is the computer. The September spacecraft remains up to 4,000 kg. The 2027 window sits in the same season as the fourth-quarter 2027 target above. The [rack page](/technical/nvl72/) keeps this record apart from the unconfirmed Kessel midplane.
 
 **Factory.** Not a spacecraft revision, and not a launch slot.

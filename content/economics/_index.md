@@ -17,7 +17,7 @@ These comparisons do not share one multiple. A comment that orbit is about 3× t
 
 Four inputs show up in every serious model on this page.
 
-**Dollars per kilogram.** The [glossary](/glossary/#starship) uses about $1,500–2,000/kg as the working Falcon 9 range. Starship's stated target is under $100/kg. That target is not the price of a flight today. Google has described its Suncatcher design as competitive once launch approaches about $200/kg.
+**Dollars per kilogram.** The [glossary](/glossary/#starship) uses about $1,500–2,000/kg as the working Falcon 9 range. Starship's stated target is under $100/kg. That target is not the price of a flight today. On [22 December 2026](/news/starship-flight-16-recovers-both-stages) Flight 16 recovered both stages of one flight, deployed 24 Starlink satellites, and published no new dollars-per-kilogram figure. Google has described its Suncatcher design as competitive once launch approaches about $200/kg.
 
 **Kilograms per kilowatt.** Solar arrays and radiators have to fly with the chips. IEEE Spectrum's June 2026 analysis, linked from [News](/news/ieee-spectrum-thermodynamics-rules-orbital-data-centers/), argues those two can be 65–70% of the satellite's mass. A lower launch price does not close the case if each kilowatt still weighs that much. See [kg per kW](/glossary/#kg-per-kw).
 
@@ -32,7 +32,7 @@ The chart is a historical $/kg series. The Falcon 9 point is an early figure in 
 <div class="chart-section">
   <h3 class="section-title">Launch Cost Comparison ($/kg to LEO)</h3>
   <canvas id="launch-cost-chart" width="600" height="320"></canvas>
-  <p>Inflation-adjusted 2021 USD/kg to LEO from CSIS Aerospace dataset.<br>Starship is a SpaceX reusability target. The Falcon 9 point is an early figure in this dataset, not a current price.</p>
+  <p>Inflation-adjusted 2021 USD/kg to LEO from CSIS Aerospace dataset.<br>Starship is a SpaceX reusability target. Flight 16 recovered both stages and published no price. The Falcon 9 point is an early figure in this dataset, not a current price.</p>
 </div>
 
 ## Published comparisons
